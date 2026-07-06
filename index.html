@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+    <title>WorkBridge Ghana | Empowering Local Talent</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-background text-on-surface">
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm h-16">
+<div class="flex items-center justify-between px-container-margin h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="WorkBridge Ghana Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFpVyJPkq5vvicErr0jHUUC6xWnELisJ4qYxaQEkbmNMlbSQe4O8LMENICjAPb-FRdoYeRTXDnbvIq0xtv_EPmehFxEkKhLDJu1W9DE7NeWRsoBajSiRXxFU_6KrzF6oez5L4lTthhE8suLMI6inqp3WKJ94B5PRt0yyHyncatrJFj_WHKBFGMJtQ62TWoVlbxsoGYsl-oDZWTyXxJ1OCfBrnQX2bLJpOVIolPaTGgDaDiDumT7MGVQ"/>
+</div>
+<span class="font-headline-md text-lg md:text-headline-md font-bold text-primary truncate" data-t="app_title">WorkBridge Ghana</span>
+</div>
+<div class="flex items-center gap-2 md:gap-4">
+<select class="bg-surface-container-low border-none rounded-lg font-label-sm text-primary py-1 pr-8 focus:ring-0 cursor-pointer hidden md:block" id="header-lang-select" onchange="switchLanguage(this.value)">
+<option value="en">English</option>
+<option value="tw">Twi</option>
+<option value="ga">Ga</option>
+<option value="ew">Ewe</option>
+</select>
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-high rounded-full transition-colors active:scale-95 duration-150" data-icon="notifications">notifications</button>
+<div class="hidden lg:flex items-center gap-6">
+<a class="font-label-md text-primary" data-t="nav_home" href="#">Home</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" data-t="nav_jobs" href="#">Jobs</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" data-t="nav_skills" href="#">Skills</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" data-t="nav_community" href="#">Community</a>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-16 pb-24 md:pb-0">
+<section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden px-container-margin py-xl">
+<div class="relative z-10 max-w-4xl text-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container/10 text-primary font-label-md mb-6 border border-primary/20">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span data-t="hero_badge">The Official Career Gateway for Ghana</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-[1.1] tracking-tight">
+<span data-t="hero_title_1">Ghana's Future is in</span> <span class="text-gradient" data-t="hero_title_2">Your Hands.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto" data-t="hero_desc">
+                    Today, over 12% of our youth face unemployment. We aren't just a job board; we are the bridge between your potential and the modern global industry. The time to act is now.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto h-12 px-8 bg-primary-container text-on-primary-container rounded-xl font-label-md shadow-lg hover:shadow-xl transition-all active:scale-95 flex items-center justify-center gap-2" onclick="document.getElementById('job-modal').classList.remove('hidden')">
+<span data-t="btn_find_opp">Find My Opportunity</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="w-full sm:w-auto h-12 px-8 bg-surface-container-high text-on-surface rounded-xl font-label-md hover:bg-surface-container-highest transition-all active:scale-95" onclick="document.getElementById('employer-modal').classList.remove('hidden')">
+<span data-t="btn_reg_employer">Register as Employer</span>
+</button>
+</div>
+</div>
+</section>
+<section class="px-container-margin py-lg max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div class="font-headline-md text-headline-md text-primary font-bold">15,000+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1" data-t="stat_jobs">Jobs Found</div>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/10 flex items-center justify-center text-secondary mb-4">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="font-headline-md text-headline-md text-secondary font-bold">25,000+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1" data-t="stat_skills">Skills Certified</div>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/10 flex items-center justify-center text-tertiary mb-4">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<div class="font-headline-md text-headline-md text-tertiary font-bold">500+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1" data-t="stat_startups">Startups Funded</div>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm hover:shadow-md transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-xl bg-error-container/10 flex items-center justify-center text-error mb-4">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div class="font-headline-md text-headline-md text-error font-bold">1.2M</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1" data-t="stat_community">Community Members</div>
+</div>
+</div>
+</section>
+<section class="px-container-margin py-lg max-w-7xl mx-auto">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg mb-2" data-t="sol_title">The Solutions Ecosystem</h2>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="sol_desc">Strategic pathways designed to bridge the gap between education and industry.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md h-auto md:min-h-[600px]">
+<div class="md:col-span-8 relative overflow-hidden group rounded-2xl border border-outline-variant bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-40" data-alt="Modern office in Accra" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1X-Ttr5jI7f2HNoif2VOsiXldaaK7OFH5P2enag-aVOykQKBlHSJ5K_h87jpu1MoNHpou7Rbek3kXP9oC9WqBOCWRizHXVqRsOi4c700dr3zVUL9eJfQPkDBcKo4oLACISVL_e25kqxRLwiKK93VhnVH500tmq9XeVlIX-NrJ7pDXDGh2sFkvIf8giXSS4-DfNQM3Hd5HOS8HEuCg5rfnHK5bQtTpOJYDvDyojueE_1JiFzZ-adiB_g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 p-8 h-full flex flex-col justify-end">
+<h3 class="font-headline-md text-headline-md mb-2" data-t="card_job_title">Direct Connections to Opportunity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-md" data-t="card_job_desc">Access exclusive roles from Ghana's leading tech hubs, manufacturing plants, and financial institutions.</p>
+<button class="w-fit h-12 px-6 bg-primary text-on-primary rounded-xl font-label-md flex items-center gap-2 hover:bg-primary-container transition-all active:scale-95" onclick="document.getElementById('job-modal').classList.remove('hidden')">
+<span data-t="btn_browse_jobs">Browse Jobs</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-4 bg-secondary-fixed text-on-secondary-fixed p-8 rounded-2xl flex flex-col">
+<span class="material-symbols-outlined text-[48px] mb-4">school</span>
+<h3 class="font-headline-md text-headline-md mb-2" data-t="card_skill_title">Bridge the Skills Gap</h3>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant mb-auto" data-t="card_skill_desc">Curated courses from global partners tailored for the local market demands.</p>
+<button class="mt-8 w-full h-12 px-6 bg-secondary text-on-secondary rounded-xl font-label-md hover:bg-on-secondary-fixed-variant transition-all" onclick="document.getElementById('mentor-modal').classList.remove('hidden')">
+<span data-t="btn_start_learning">Start Learning</span>
+</button>
+</div>
+<div class="md:col-span-4 bg-tertiary-fixed text-on-tertiary-fixed p-8 rounded-2xl flex flex-col">
+<span class="material-symbols-outlined text-[48px] mb-4">lightbulb</span>
+<h3 class="font-headline-md text-headline-md mb-2" data-t="card_ent_title">Build Your Own Future</h3>
+<p class="font-body-md text-body-md text-on-tertiary-fixed-variant mb-auto" data-t="card_ent_desc">Resources, funding opportunities, and business legal support for aspiring entrepreneurs.</p>
+<button class="mt-8 w-full h-12 px-6 bg-tertiary text-on-tertiary rounded-xl font-label-md hover:bg-on-tertiary-fixed-variant transition-all" onclick="document.getElementById('resources-modal').classList.remove('hidden')">
+<span data-t="btn_get_resources">Get Resources</span>
+</button>
+</div>
+<div class="md:col-span-8 bg-surface-container-high border border-outline-variant p-8 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-md">
+<div>
+<h3 class="font-headline-md text-headline-md mb-2" data-t="card_comm_title">Success is better shared</h3>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="card_comm_desc">Join 50k+ youth in our peer-to-peer mentorship groups.</p>
+</div>
+<div class="flex -space-x-3 overflow-hidden">
+<div class="w-12 h-12 rounded-full border-2 border-surface bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1KixdhCQOE7Zos39OxX2CNiB2qkvXQDLELMa1gNsvovapnFNoybqsINWwN89YnRZKS9qjicihk_gwN2UdZMM37_7Rx4Q6N-D5TxRc-OdlP-wc-9AO0vXBUbuSsiYDxAowFV5NMIIDeGhw_0JNiGoemWWsNiSnygrVPZl2Z86Ye8-ZVUQuXsEXMDxsULO7pAfhZqKnjCYswO2s0TCctFBwvmSfDL5YIcCUlHQFVSMuk9HZHRSAX-2INQ"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIhZRS3MBojybotGhHoEURu05KhNY2tV6XJs27GLXNKYeAHfkMe3ekhM6J92etV7VXPQFvt8ttH1_UUGTlY-oSeVM-YZNHm31EDpYMF7s7qvuDpU-W548SDtdnugbOO_zeGws38Xc7Ht8YsLaLx954G2wDLzWru8PVoWFWTFHMXLUREyYZjHj6wiOl4L3RwspcdOYhZlajGP3BB3QpANPIMz0lIDxPBM8jDl8tj1EZXX5ItL0OZMsxJA"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS0vHmIedX9NrcTrBuQUZWa3Amoh9w_fRX5dLSK0RooV-jcxzT1AntM1aSlvf8AL0-Ia-mhH8NvQcnr9OauufKVnfUzw85sq9sB3iucdmYowVLRBaLM_jnkVu6EpLiZab3hne9ynyZCogMzLBJg8L84mGKey7UqT8wAOTWR9LQmVndtpODKltDGJW7fomfUkY6BKUNQ0p5E3kXI7ImmLf3VYOvS7H2XFDKSDFr51d0Wkt_bikpQPX9PQ"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-surface bg-primary text-on-primary flex items-center justify-center font-label-sm">
+                            +4k
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-low py-lg px-container-margin">
+<div class="max-w-7xl mx-auto">
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-2" data-t="support_title">Community & Support</h2>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="support_desc">You're not doing this alone. We have an ecosystem behind you.</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-2 hover:underline">
+<span data-t="support_all_partners">View All Partners</span> <span class="material-symbols-outlined">north_east</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="p-6 bg-surface border border-outline-variant rounded-2xl flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface" data-t="sup_card_1_title">Guided by Pros</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="sup_card_1_desc">Connect with senior professionals from MTN, GCB Bank, and more for 1-on-1 career coaching.</p>
+</div>
+<div class="p-6 bg-surface border border-outline-variant rounded-2xl flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">stars</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface" data-t="sup_card_2_title">Real Success</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="sup_card_2_desc">Read how Kofi secured a remote engineering role in Kumasi through our Skills Certification.</p>
+</div>
+<div class="p-6 bg-surface border border-outline-variant rounded-2xl flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface" data-t="sup_card_3_title">State Support</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="sup_card_3_desc">Fully integrated with National Service Scheme (NSS) and Ministry of Employment initiatives.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="px-container-margin py-lg max-w-7xl mx-auto">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg mb-2" data-t="success_title">Success Stories</h2>
+<p class="font-body-md text-body-md text-on-surface-variant" data-t="success_desc">Real stories from real people who transformed their careers through WorkBridge.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface" data-t="t1_name">Ama Serwaa</div>
+<div class="text-label-sm text-on-surface-variant" data-t="t1_role">Software Developer, Accra</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic" data-t="t1_quote">"WorkBridge helped me bridge the gap between my degree and my dream job at a top tech hub."</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary">person</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface" data-t="t2_name">Kwame Boateng</div>
+<div class="text-label-sm text-on-surface-variant" data-t="t2_role">Agribusiness Manager, Kumasi</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic" data-t="t2_quote">"The resources and mentoring I found here were exactly what I needed to launch my cocoa processing business."</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant rounded-2xl shadow-sm flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<div>
+<div class="font-label-md text-on-surface" data-t="t3_name">Efua Mensah</div>
+<div class="text-label-sm text-on-surface-variant" data-t="t3_role">Customer Success Lead, Takoradi</div>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic" data-t="t3_quote">"I found a role that perfectly matches my skills and offers the growth I was looking for."</p>
+</div>
+</div>
+</section>
+<section class="py-lg px-container-margin max-w-2xl mx-auto text-center">
+<h3 class="font-headline-md text-headline-md mb-6" data-t="lang_section_title">Experience WorkBridge in your language</h3>
+<div class="flex flex-wrap justify-center gap-3">
+<button class="lang-btn px-6 py-2 rounded-full border-2 border-primary bg-primary text-on-primary font-label-md transition-all" data-lang="en" onclick="switchLanguage('en')">English</button>
+<button class="lang-btn px-6 py-2 rounded-full border border-outline-variant bg-surface hover:border-primary transition-all font-label-md text-on-surface" data-lang="tw" onclick="switchLanguage('tw')">Twi</button>
+<button class="lang-btn px-6 py-2 rounded-full border border-outline-variant bg-surface hover:border-primary transition-all font-label-md text-on-surface" data-lang="ga" onclick="switchLanguage('ga')">Ga</button>
+<button class="lang-btn px-6 py-2 rounded-full border border-outline-variant bg-surface hover:border-primary transition-all font-label-md text-on-surface" data-lang="ew" onclick="switchLanguage('ew')">Ewe</button>
+</div>
+</section>
+<footer class="bg-surface-container-low border-t border-outline-variant mt-20">
+<div class="w-full px-container-margin py-lg flex flex-col md:flex-row justify-between items-center gap-md max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-sm text-headline-sm text-primary" data-t="app_title">WorkBridge Ghana</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left" data-t="footer_copy">© 2024 WorkBridge Ghana. Empowering Local Talent.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all" data-t="f_gov" href="#">Government Portals</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all" data-t="f_ngo" href="#">NGO Partners</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all" data-t="f_mentor" href="#">Mentorship Network</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline transition-all" data-t="f_privacy" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</main>
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-2 py-3 pb-safe bg-surface border-t border-outline-variant shadow-lg z-50">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-1" data-t="nav_home">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-label-sm text-label-sm mt-1" data-t="nav_jobs">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-label-sm text-label-sm mt-1" data-t="nav_skills">Skills</span>
+</a>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 duration-200" onclick="toggleMobileLang()">
+<span class="material-symbols-outlined">language</span>
+<span class="font-label-sm text-label-sm mt-1" data-t="nav_lang">Lang</span>
+</button>
+</nav>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm hidden" id="job-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl overflow-hidden flex flex-col">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary" data-t="modal_job_title">Sample Opportunities</h3>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high p-2 rounded-full transition-colors" onclick="document.getElementById('job-modal').classList.add('hidden')">close</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="p-4 bg-surface-container-low rounded-xl border border-outline-variant">
+<div class="font-label-md text-on-surface" data-t="j1_title">Agricultural Tech Specialist</div>
+<div class="text-label-sm text-on-surface-variant" data-t="loc_tamale">Tamale</div>
+</div>
+<div class="p-4 bg-surface-container-low rounded-xl border border-outline-variant">
+<div class="font-label-md text-on-surface" data-t="j2_title">Mobile App Developer</div>
+<div class="text-label-sm text-on-surface-variant" data-t="loc_accra">Accra</div>
+</div>
+</div>
+<div class="p-6 bg-surface-container-high">
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-label-md" data-t="modal_close" onclick="document.getElementById('job-modal').classList.add('hidden')">Close</button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm hidden" id="employer-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl overflow-hidden flex flex-col max-h-[90vh]">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary" data-t="modal_emp_title">Employer Registration</h3>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high p-2 rounded-full transition-colors" onclick="document.getElementById('employer-modal').classList.add('hidden')">close</button>
+</div>
+<div class="p-6 flex flex-col gap-6 overflow-y-auto">
+<section>
+<h4 class="font-label-md text-primary uppercase tracking-wider mb-3" data-t="m_qual">Qualifications</h4>
+<ul class="flex flex-col gap-2">
+<li class="flex items-start gap-2 text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[20px]">check_circle</span><span data-t="q1">Valid Business Registration (RGD)</span></li>
+<li class="flex items-start gap-2 text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[20px]">check_circle</span><span data-t="q2">Tax Clearance Certificate</span></li>
+</ul>
+</section>
+</div>
+<div class="p-6 bg-surface-container-high border-t border-outline-variant">
+<button class="w-full h-12 bg-primary text-on-primary rounded-xl font-label-md shadow-lg" data-t="m_proceed" onclick="document.getElementById('employer-modal').classList.add('hidden')">Proceed to Onboarding</button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm hidden" id="mentor-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl overflow-hidden flex flex-col max-h-[90vh]">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-secondary" data-t="modal_mentor_title">Connect with Mentors</h3>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high p-2 rounded-full transition-colors" onclick="document.getElementById('mentor-modal').classList.add('hidden')">close</button>
+</div>
+<div class="p-6 flex flex-col gap-4 overflow-y-auto">
+<div class="p-4 bg-surface-container-low rounded-xl border border-outline-variant flex flex-col gap-2">
+<div>
+<div class="font-label-md text-on-surface">Kofi Mensah</div>
+<div class="text-label-sm text-on-surface-variant" data-t="m1_specialty">Specialty: Frontend Development</div>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary rounded-lg font-label-sm" data-t="m_req">Request Session</button>
+</div>
+</div>
+<div class="p-6 bg-surface-container-high">
+<button class="w-full h-12 bg-secondary text-on-secondary rounded-xl font-label-md" data-t="modal_close" onclick="document.getElementById('mentor-modal').classList.add('hidden')">Close</button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm hidden" id="resources-modal">
+<div class="bg-surface-container-lowest w-full max-w-md rounded-2xl shadow-xl overflow-hidden flex flex-col max-h-[90vh]">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-tertiary" data-t="modal_resources_title">Entrepreneurship Resources</h3>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-high p-2 rounded-full transition-colors" onclick="document.getElementById('resources-modal').classList.add('hidden')">close</button>
+</div>
+<div class="p-6 flex flex-col gap-4 overflow-y-auto">
+<div class="p-4 bg-surface-container-low rounded-xl border border-outline-variant">
+<div class="font-label-md text-on-surface" data-t="r1_title">Seed Funding & Grants Toolkit</div>
+<p class="text-body-sm text-on-surface-variant mt-1" data-t="r1_desc">A comprehensive roadmap to getting your startup funded in Ghana.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-high">
+<button class="w-full h-12 bg-tertiary text-on-tertiary rounded-xl font-label-md" data-t="modal_close" onclick="document.getElementById('resources-modal').classList.add('hidden')">Close</button>
+</div>
+</div>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
